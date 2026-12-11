@@ -1,0 +1,11 @@
+[Unit]
+Description=Automatically Start Spotify Playback
+Requires=spotify-browser.service
+After=spotify-browser.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/shehan/spotify_autoplay.py
+
+[Install]
+WantedBy=default.target

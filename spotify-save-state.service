@@ -1,0 +1,13 @@
+[Unit]
+Description=Spotify Last Played Song Memory
+After=spotify-browser.service
+Requires=spotify-browser.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/shehan/spotify_save_state.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

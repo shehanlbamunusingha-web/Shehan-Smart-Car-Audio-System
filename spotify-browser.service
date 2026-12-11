@@ -1,0 +1,15 @@
+[Unit]
+Description=Spotify Web Player
+After=graphical-session.target
+
+[Service]
+Type=simple
+Environment=WAYLAND_DISPLAY=wayland-0
+Environment=XDG_RUNTIME_DIR=/run/user/1000
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+ExecStart=/usr/bin/chromium --password-store=basic --ozone-platform=wayland --disable-gpu --disable-gpu-compositing --no-first-run --autoplay-policy=no-user-gesture-required --remote-debugging-port=9222 --remote-debugging-address=127.0.0.1 --disable-background-networking --disable-component-update --disable-sync --disable-extensions --process-per-site --renderer-process-limit=3 https://open.spotify.com
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
