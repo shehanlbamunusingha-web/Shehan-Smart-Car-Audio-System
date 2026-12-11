@@ -2,16 +2,16 @@
 
 ### Raspberry Pi-Based Smart Audio Platform with Spotify Integration, Bluetooth Connectivity & Automated Self-Recovery
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Raspberry%20Pi%203B-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white](https://img.shields.io/badge/Platform-Raspberry%20Pi%203B-C51A4A?style=for-the-badge\&logo=raspberrypi\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/OS-Raspberry%20Pi%20OS-A22846?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/OS-Raspberry%20Pi%20OS-A22846?style=for-the-badge\&logo=linux\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Audio-Bluetooth%20A2DP-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white](https://img.shields.io/badge/Audio-Bluetooth%20A2DP-0082FC?style=for-the-badge\&logo=bluetooth\&logoColor=white)"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Raspberry%20Pi%203B-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OS-Raspberry%20Pi%20OS-A22846?style=for-the-badge&logo=linux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Audio-Bluetooth%20A2DP-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white"/>
+</p>
 
-\<p align="center">
-&#x20; \<b>Building a smarter, automated and self-recovering car audio experience.\</b>
-\</p>
+<p align="center">
+  <b>Building a smarter, automated and self-recovering car audio experience.</b>
+</p>
 
 ---
 
@@ -27,24 +27,22 @@ Unlike a conventional music player, this project focuses on automation, reliabil
 
 ## 🚀 Key Features
 
-| Feature                  | Description                                       |
-| ------------------------ | ------------------------------------------------- |
-| 🎵 Spotify Integration   | Online music streaming through Spotify Web Player |
-| 🔵 Bluetooth Audio       | Wireless audio streaming using A2DP               |
-| 🎛️ Media Control        | Bluetooth AVRCP integration                       |
-| 🤖 System Automation     | Automated startup and background operations       |
-| 🔍 Continuous Monitoring | Internet, browser and playback monitoring         |
-| 🔄 Self-Recovery         | Automated browser and playback recovery attempts  |
-| 💾 Playback Memory       | Persistent playback information using JSON        |
-| ⚙️ Service Management    | Independent Linux background services             |
+| Feature | Description |
+|---|---|
+| 🎵 Spotify Integration | Online music streaming through Spotify Web Player |
+| 🔵 Bluetooth Audio | Wireless audio streaming using A2DP |
+| 🎛️ Media Control | Bluetooth AVRCP integration |
+| 🤖 System Automation | Automated startup and background operations |
+| 🔍 Continuous Monitoring | Internet, browser and playback monitoring |
+| 🔄 Self-Recovery | Automated browser and playback recovery attempts |
+| 💾 Playback Memory | Persistent playback information using JSON |
+| ⚙️ Service Management | Independent Linux background services |
 
 ---
 
 ## 🤖 Automated Monitoring & Self-Recovery Architecture
 
-\<blockquote>
-The primary engineering focus of this project is developing an automated audio platform capable of monitoring its own operation, detecting potential failures and initiating recovery procedures without requiring manual intervention.
-\</blockquote>
+> The primary engineering focus of this project is developing an automated audio platform capable of monitoring its own operation, detecting potential failures and initiating recovery procedures without requiring manual intervention.
 
 ### 1. Continuous System Monitoring
 
@@ -112,28 +110,69 @@ flowchart TD
 
 ## 🛠️ Hardware Architecture
 
-| Component                  | Function                 |
-| -------------------------- | ------------------------ |
+| Component | Function |
+|---|---|
 | Raspberry Pi 3B (1 GB RAM) | Main processing platform |
-| Car Bluetooth Audio System | Wireless audio output    |
-| Internet Connection        | Spotify streaming        |
-| Power Supply               | Raspberry Pi power       |
+| Car Bluetooth Audio System | Wireless audio output |
+| Internet Connection | Spotify streaming |
+| Power Supply | Raspberry Pi power |
 
 ## 💻 Software & Technologies
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-Automation-3776AB?logo=python&logoColor=white](https://img.shields.io/badge/Python-Automation-3776AB?logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Linux-Embedded%20OS-FCC624?logo=linux&logoColor=black](https://img.shields.io/badge/Linux-Embedded%20OS-FCC624?logo=linux\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/systemd-Service%20Management-222222](https://img.shields.io/badge/systemd-Service%20Management-222222)"/>   \<img src="[https://img.shields.io/badge/Chromium-Browser%20Automation-4285F4?logo=googlechrome&logoColor=white](https://img.shields.io/badge/Chromium-Browser%20Automation-4285F4?logo=googlechrome\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/WebSocket-Communication-000000](https://img.shields.io/badge/WebSocket-Communication-000000)"/>   \<img src="[https://img.shields.io/badge/JSON-State%20Storage-000000?logo=json&logoColor=white](https://img.shields.io/badge/JSON-State%20Storage-000000?logo=json\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Bluetooth-A2DP%20%7C%20AVRCP-0082FC?logo=bluetooth&logoColor=white](https://img.shields.io/badge/Bluetooth-A2DP%20%7C%20AVRCP-0082FC?logo=bluetooth\&logoColor=white)"/> \</p>
+The following technologies are used throughout the project.
 
-| Technology               | Application                   |
-| ------------------------ | ----------------------------- |
-| Raspberry Pi OS          | Embedded Linux platform       |
-| Python                   | Automation and monitoring     |
-| systemd                  | Background service management |
-| Chromium                 | Spotify Web Player            |
-| WebSocket                | Browser communication         |
-| Chrome DevTools Protocol | Browser automation            |
-| JSON                     | Playback-state storage        |
-| Bluetooth A2DP           | Wireless audio streaming      |
-| Bluetooth AVRCP          | Media-control communication   |
+### Programming & Automation
+
+<p>
+  <img src="https://img.shields.io/badge/Python-Automation-3776AB?logo=python&logoColor=white"/>
+</p>
+
+### Operating System & Service Management
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-Embedded%20OS-FCC624?logo=linux&logoColor=black"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/systemd-Service%20Management-222222"/>
+</p>
+
+### Browser Automation & Communication
+
+<p>
+  <img src="https://img.shields.io/badge/Chromium-Browser%20Automation-4285F4?logo=googlechrome&logoColor=white"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/WebSocket-Communication-000000"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Chrome%20DevTools%20Protocol-Browser%20Control-4285F4"/>
+</p>
+
+### Data Storage
+
+<p>
+  <img src="https://img.shields.io/badge/JSON-State%20Storage-000000?logo=json&logoColor=white"/>
+</p>
+
+### Wireless Audio Communication
+
+<p>
+  <img src="https://img.shields.io/badge/Bluetooth-A2DP%20%7C%20AVRCP-0082FC?logo=bluetooth&logoColor=white"/>
+</p>
+
+### Technology Applications
+
+| Technology | Application |
+|---|---|
+| Raspberry Pi OS | Embedded Linux platform |
+| Python | Automation and monitoring |
+| systemd | Background service management |
+| Chromium | Spotify Web Player |
+| WebSocket | Browser communication |
+| Chrome DevTools Protocol | Browser automation |
+| JSON | Playback-state storage |
+| Bluetooth A2DP | Wireless audio streaming |
+| Bluetooth AVRCP | Media-control communication |
 
 ---
 
@@ -141,11 +180,11 @@ flowchart TD
 
 The system uses independent Linux services to automate different operations.
 
-| Service            | Responsibility                      |
-| ------------------ | ----------------------------------- |
-| Spotify Recovery   | Monitoring and recovery procedures  |
-| Spotify Save State | Playback-state storage              |
-| Spotify AVRCP      | Bluetooth media-control integration |
+| Service | Responsibility |
+|---|---|
+| Spotify Recovery | Monitoring and recovery procedures |
+| Spotify Save State | Playback-state storage |
+| Spotify AVRCP | Bluetooth media-control integration |
 
 These services are designed to operate independently and support the overall automation architecture.
 
@@ -183,7 +222,7 @@ Shehan-Smart-Car-Audio-System/
 
 ## 🚧 Development Status
 
-\<kbd>IN DEVELOPMENT\</kbd>
+**Status: IN DEVELOPMENT**
 
 Current development priorities:
 
@@ -221,15 +260,17 @@ Current development priorities:
 **Shehan Lakshitha Bamunusinghe**
 
 Electrical & Electronic Technology Undergraduate
+
 Faculty of Technology
+
 Rajarata University of Sri Lanka
 
 Interested in Embedded Systems, Electronics, Automation, Robotics and Intelligent Engineering Solutions.
 
 ---
 
-\<p align="center">
-&#x20; \<b>Designed, developed and tested by Shehan Lakshitha Bamunusinghe.\</b>
-&#x20; \<br/>
-&#x20; \<i>Building practical engineering solutions through experimentation and innovation.\</i>
-\</p>
+<p align="center">
+  <b>Designed, developed and tested by Shehan Lakshitha Bamunusinghe.</b>
+  <br/>
+  <i>Building practical engineering solutions through experimentation and innovation.</i>
+</p>
