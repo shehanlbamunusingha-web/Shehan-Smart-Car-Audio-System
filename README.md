@@ -17,7 +17,7 @@
 
 ## 🌟 Project Overview
 
-**Shehan Smart Car Audio System** is a custom-built smart car audio platform powered by a Raspberry Pi 3B.
+**Shehan Smart Car Audio Sytem** is a custom-built smart car audio platform powered by a Raspberry Pi 3B.
 
 The project aims to transform a conventional car audio system into an intelligent music platform by combining Spotify streaming, Bluetooth audio communication, Python automation and Embedded Linux technologies.
 
