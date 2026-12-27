@@ -1,6 +1,6 @@
 # 🚗 Shehan Smart Car Audio System
 
-### Raspberry Pi-Based Smart Audio Platform with Spotify Integration, Bluetooth Connectivity & Automated Self-Recovery
+### Raspberry Pi-Based Smart Audio Platform with Spotify Integration, Bluetooth Connectivity & Automated Self--Recovery
 
 <p align="center">
   <img src="https://img.shields.io/badge/Platform-Raspberry%20Pi%203B-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
